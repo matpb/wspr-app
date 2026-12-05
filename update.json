@@ -1,27 +1,27 @@
 {
-  "version": "5.12.1",
+  "version": "5.13.0",
   "notes": "",
-  "pub_date": "2026-11-23T14:09:46Z",
+  "pub_date": "2026-12-05T06:38:30Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFJrdDJrV0I3a2dlVnFJM2pId2RvK3JadEd1Ly9MbXBSOFkzMjdIMUp5QXZPYVJVYisvRkJzMFIrWmlRbk9NSmR5TXdtQ1hxNHQ5ZHYvcnRqZTYxVWg5Mkt0REc0cGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDQyOTgxCWZpbGU6V3Nwcl81LjEyLjFfYW1kNjQuQXBwSW1hZ2UKTExrWXZqdll0dlp1emlsWEtHMkxVUGdCUGhibWlKQ2puOFJWM0hWTUNERUlMRkdLUnhzZzFWMUZSVDgwWDJ4WkxVMjFuQjRwNytrUjA4UFhsUlQ1RFE9PQo=",
-      "url": "https://github.com/matpb/wspr-app/releases/download/v5.12.1/Wspr_5.12.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFJrdDJrV0I3a3JvS0RycFdzdjFLaEVETElWazJVRGliVEdoa3lvMHg5cnVHQ0oxRm1IcThwYWNUTmllVFZDb0x4eGNGVytrY2NZV3I3dTRlNUNvWkh3dkY5M3djVVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyNzA1CWZpbGU6V3Nwcl81LjEzLjBfYW1kNjQuQXBwSW1hZ2UKV2V6dWs5bEhuOU9lN25wSk5wd1NZSFBiSEFFWDBzaCt1S3JkNmhrZEx4ckRkMnZGTHZERUM2eDU4T2RDRG9GVVBUd21XZG1KTFYvNFlMNGZnL3RIQUE9PQo=",
+      "url": "https://github.com/matpb/wspr-app/releases/download/v5.13.0/Wspr_5.13.0_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFJrdDJrV0I3a3FPQ0pVa1lNQ3JSYkFrNGNQL3l5eE40amxRbHdTdjNKYlRQSmZvam1HQmxEWE9hdTdXVkZVS3R4bnp3S1pJS3RFeXczb1hoSjhldjZCNnRrcWs1UVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDQyOTgxCWZpbGU6V3Nwcl81LjEyLjFfYW1kNjQuZGViCk94UThZVFByV0JKR2RvTW9aK01yTEJmbjkzUnRjMTh5aWZ1ZXVqTGZNb2MzWGdjQVV6dCtmNjF1bkZMMGsxam1ZdXM1Z09OS0tCRldSbHZsTVhiQ0JnPT0K",
-      "url": "https://github.com/matpb/wspr-app/releases/download/v5.12.1/Wspr_5.12.1_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFJrdDJrV0I3a2lDeTB4Y0V6Mnh2aFpNbUtqOC9RbWNuZGJlRENCNjROZmhBODdFc2tFcmVtZTg0c0N0SkN1ZnlkNkdLMkdham9TeE9GTVczM2JLUnN6YnVNSEJQRVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyNzA1CWZpbGU6V3Nwcl81LjEzLjBfYW1kNjQuZGViCkptbVdQQ3B5MEpSTU5jV3Zkb2ZlT2t6WVh0bVNJbnJtY2NnRDdKU0pBUXlhNTRvR3VOVmwzNzBuZEZMZ2dGSlJsSG40ZG1lN0tBQ2ZWYU5XN2RqakFBPT0K",
+      "url": "https://github.com/matpb/wspr-app/releases/download/v5.13.0/Wspr_5.13.0_amd64.deb"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFJrdDJrV0I3a2wxZkNYaXVSQ21yaTEzbzVvT0R1UGxza2tsY2ZCNjR5Uk4zQXh0NWhXOHRRODEyM2JDUGg4NHhRZ1dlOWRBUTFLM3UrcE1WRGh5NlkrVlhwRGZwblE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDQyOTg0CWZpbGU6V3Nwci5hcHAudGFyLmd6CnNwRHBNcWlNZjdSS29EOGd6RTNyOFFFczFGd1BSQkU5MjdaOWRZRllwTWJEekFaaDVORlUveGE3bFdEZ3ZycmljbnZQYXdkT1lDZkJIQnU0ZnFyRER3PT0K",
-      "url": "https://github.com/matpb/wspr-app/releases/download/v5.12.1/Wspr.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFJrdDJrV0I3a3BsaVhna0t3Vy9YbWc1TEltOEVwRHpCKzl0OC9iUDJMYXFhaTF5WWJhZDc4U3BtNFdhOXMyS1B5RXBTRGNURTZzenNoZWd5Uk5QUHRrVWNwUEtRUVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyNzA4CWZpbGU6V3Nwci5hcHAudGFyLmd6CkFvUkJTVjNCVmE1TlV3eEJqYnZlY1FrOWlFTEtzTzFUS01SendMUE9veWRQSlArd2t2UE00UEFRTTFEQ2ZpMXMzZnNQay81bG5kcU5WZ244N2VuOUJnPT0K",
+      "url": "https://github.com/matpb/wspr-app/releases/download/v5.13.0/Wspr.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFJrdDJrV0I3a2wxZkNYaXVSQ21yaTEzbzVvT0R1UGxza2tsY2ZCNjR5Uk4zQXh0NWhXOHRRODEyM2JDUGg4NHhRZ1dlOWRBUTFLM3UrcE1WRGh5NlkrVlhwRGZwblE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDQyOTg0CWZpbGU6V3Nwci5hcHAudGFyLmd6CnNwRHBNcWlNZjdSS29EOGd6RTNyOFFFczFGd1BSQkU5MjdaOWRZRllwTWJEekFaaDVORlUveGE3bFdEZ3ZycmljbnZQYXdkT1lDZkJIQnU0ZnFyRER3PT0K",
-      "url": "https://github.com/matpb/wspr-app/releases/download/v5.12.1/Wspr.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFJrdDJrV0I3a3BsaVhna0t3Vy9YbWc1TEltOEVwRHpCKzl0OC9iUDJMYXFhaTF5WWJhZDc4U3BtNFdhOXMyS1B5RXBTRGNURTZzenNoZWd5Uk5QUHRrVWNwUEtRUVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyNzA4CWZpbGU6V3Nwci5hcHAudGFyLmd6CkFvUkJTVjNCVmE1TlV3eEJqYnZlY1FrOWlFTEtzTzFUS01SendMUE9veWRQSlArd2t2UE00UEFRTTFEQ2ZpMXMzZnNQay81bG5kcU5WZ244N2VuOUJnPT0K",
+      "url": "https://github.com/matpb/wspr-app/releases/download/v5.13.0/Wspr.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFJrdDJrV0I3a2hYTE5WMW42ZTB1amVpd1gyU0dzTkpwNkpvYUFqb3IrbmJ3Q1pFTEh6ZHZwR3BiSW9xNkxtcS9SMUt2cms5SFpsQVNmUU96ZitnTisyUExhN1IyS0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDQyOTg2CWZpbGU6V3Nwcl81LjEyLjFfeDY0LXNldHVwLmV4ZQpEbjhjS2ozVWRIUXFHR2dxam1waXNVeElFamIzWkVGekRoSlU2UUFlOVpDOTRHSUFRZXVMMWZaT1hkVXlFRGtBMXVRTXMzVGtlYnlJU1VYc1BNbVhEZz09Cg==",
-      "url": "https://github.com/matpb/wspr-app/releases/download/v5.12.1/Wspr_5.12.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFJrdDJrV0I3a2xEcDBEdXBQM1N0WjRqNm5qNFpCZmNMdjN1NGhzd3pLZXN4UTZIQ1pLSVZJRGQ1WW1LdCthbnppUXV1QS9kREpMak5HL0NwRFdTUHd6cmpNc01Tb2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyNzEwCWZpbGU6V3Nwcl81LjEzLjBfeDY0LXNldHVwLmV4ZQo2K2ZxTnJBcCtqZ1FhODI3ZmpIaGNjdFhyM2ZKWXJpcklSLzdsS09MSksxZEh5ZThrc1g2UVhkRG5vbSswUHRRaGZZZDBnTW9hSmJWa1FnOHVqOEtEUT09Cg==",
+      "url": "https://github.com/matpb/wspr-app/releases/download/v5.13.0/Wspr_5.13.0_x64-setup.exe"
     }
   }
 }
