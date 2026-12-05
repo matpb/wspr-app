@@ -68,7 +68,7 @@
                 "name": "Can it transcribe a voice message or a recording?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. Save the voice message or recording to your computer, then click the Wspr icon (in the menu bar at the top of the screen on a Mac, next to the clock on Windows, behind the ^ arrow if it is hidden) and choose Transcribe File…. MP3, M4A, OGG, OPUS (WhatsApp voice notes), AAC, WAV, MP4 and more. The text lands in Wspr's history, ready to copy. It writes one block of text and doesn't label who is speaking."
+                    "text": "Yes. Save the voice message or recording to your computer, then click the Wspr icon (in the menu bar at the top of the screen on a Mac, next to the clock on Windows, behind the ^ arrow if it is hidden) and choose Transcribe File…. MP3, M4A, OGG, OPUS (WhatsApp voice notes), AAC, WAV, MP4 and more. The text lands in Wspr's history, ready to copy. Turn on speaker labels in Settings and each speaker's lines are marked Speaker 1, Speaker 2, and so on."
                 }
             },
             {
@@ -556,11 +556,12 @@
         <thead><tr><th>Feature</th><th class="us">Wspr</th><th>Wispr Flow</th><th>Superwhisper</th><th>MacWhisper</th></tr></thead>
         <tbody>
           <tr><td>Price</td><td class="us"><b>$14.99 lifetime</b></td><td>$12 to $15 / month</td><td>Free, $8.49/mo or $249.99 lifetime</td><td>Free, Pro €64 once</td></tr>
-          <tr><td>Platforms</td><td class="us">macOS, Windows, Linux</td><td>macOS, Windows, iOS, Android</td><td>macOS, Windows, iOS, Android</td><td>macOS, iPhone, iPad</td></tr>
+          <tr><td>Platforms</td><td class="us">macOS, Windows, Linux</td><td>macOS, Windows, iOS, Android</td><td>macOS, Windows, Linux, iOS, Android</td><td>macOS, iPhone, iPad</td></tr>
           <tr><td>On-device transcription</td><td class="us y">✓</td><td class="n">Cloud</td><td class="y">✓</td><td class="y">✓</td></tr>
           <tr><td>AI rewrite with your own key</td><td class="us">OpenAI, Anthropic, Gemini</td><td>Proprietary</td><td>Multiple (your key)</td><td>OpenAI, Claude</td></tr>
           <tr><td>Live, system-wide dictation</td><td class="us y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
           <tr><td>File transcription</td><td class="us y">✓</td><td class="n">No (live dictation only)</td><td class="y">✓</td><td class="y">✓</td></tr>
+          <tr><td>Speaker labels in file transcripts</td><td class="us y">✓</td><td class="n">No file transcription</td><td>Pro plan</td><td class="y">✓</td></tr>
           <tr><td>One-time purchase available</td><td class="us y">✓</td><td class="n">✗</td><td class="y">✓ (lifetime tier)</td><td class="y">✓</td></tr>
         </tbody>
       </table>
@@ -578,7 +579,7 @@
       <div>
         <details open><summary>Is Wspr really free to start?</summary><p>Yes. 50 dictations in total, each up to an hour long, plus 5 file transcriptions and the built-in rewrite styles, with no card and no account. The count never resets. Pro unlocks everything for a single $14.99, paid once.</p></details>
         <details><summary>Is Wspr the same as Wispr Flow?</summary><p>No. Wspr is an independent app by Mathieu-Philippe Bourgeois, sold since early 2026. Wispr Flow is a different product from a different company, and it transcribes in the cloud. Similar names, unrelated apps.</p></details>
-        <details><summary>Can it transcribe a voice message or a recording?</summary><p>Yes. Save the voice message or recording to your computer, then click the Wspr icon (in the menu bar at the top of the screen on a Mac, next to the clock on Windows, behind the ^ arrow if it is hidden) and choose Transcribe File…. MP3, M4A, OGG, OPUS (WhatsApp voice notes), AAC, WAV, MP4 and more. The text lands in Wspr's history, ready to copy. It writes one block of text and doesn't label who is speaking.</p></details>
+        <details><summary>Can it transcribe a voice message or a recording?</summary><p>Yes. Save the voice message or recording to your computer, then click the Wspr icon (in the menu bar at the top of the screen on a Mac, next to the clock on Windows, behind the ^ arrow if it is hidden) and choose Transcribe File…. MP3, M4A, OGG, OPUS (WhatsApp voice notes), AAC, WAV, MP4 and more. The text lands in Wspr's history, ready to copy. Turn on speaker labels in Settings and each speaker's lines are marked Speaker 1, Speaker 2, and so on.</p></details>
         <details><summary>Is Wspr open source?</summary><p>No, Wspr is closed source: one developer builds and sells it, which is how it stays a one-time purchase. Your audio still never leaves your computer, and you can check that yourself: transcription works with the Wi‑Fi off. Wspr only goes online to download the speech model you pick, check for updates, activate a Pro licence, and send text to your Rewrite provider if you turn Rewrite on. The GitHub page holds this website and the downloads, not the app's code.</p></details>
         <details><summary>Why pay when free dictation apps exist?</summary><p>If a free app already does what you need, keep it. Wspr is worth $14.99 if you want the same app on Mac, Windows and Linux, or want to transcribe voice messages and recordings while you keep dictating.</p></details>
         <details><summary>Does my voice stay on my device?</summary><p>Always. Transcription runs locally with whisper.cpp on your GPU, and your audio never leaves your computer. Rewrite is optional and, when on, sends only the text to the provider you picked, with your own API key.</p></details>

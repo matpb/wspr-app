@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who Said What, Privately: Speaker Labels Without the Cloud | Wspr</title>
+    <meta name="description" content="Speaker labels turn a recording into a usable transcript, and a voiceprint is biometric data under several laws. How Otter, Fireflies, Fathom, Teams, MacWhisper, Superwhisper and Wspr handle the voices, with sources.">
+    <meta name="keywords" content="speaker diarization offline, private speaker labels, transcribe with speaker labels locally, who said what transcript, otter alternative private, voiceprint privacy, on-device speaker diarization">
+    <meta name="author" content="Mathieu-Philippe Bourgeois">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://getwspr.com/blog/speaker-labels-private-transcription.html">
+
+    <meta property="og:title" content="Who Said What, Privately: Speaker Labels Without the Cloud">
+    <meta property="og:description" content="How transcription tools tell speakers apart, what the law says about voiceprints, and how to get speaker labels with nothing uploaded.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://getwspr.com/blog/speaker-labels-private-transcription.html">
+    <meta property="og:image" content="https://getwspr.com/images/og/speaker-labels-private-transcription.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:site_name" content="Wspr">
+    <meta property="article:published_time" content="2026-12-05">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Who Said What, Privately: Speaker Labels Without the Cloud">
+    <meta name="twitter:description" content="How transcription tools tell speakers apart, what the law says about voiceprints, and how to get speaker labels with nothing uploaded.">
+    <meta name="twitter:image" content="https://getwspr.com/images/og/speaker-labels-private-transcription.png">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <meta name="theme-color" content="#000000">
+
+    <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css?v=20260930">
+    <link rel="stylesheet" href="/blog.css?v=20260930">
+    <script>document.documentElement.classList.add('js')</script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Who Said What, Privately: Speaker Labels Without the Cloud",
+        "description": "How transcription tools tell speakers apart, what the law says about voiceprints, and how to get speaker labels with nothing uploaded.",
+        "datePublished": "2026-12-05",
+        "author": {
+            "@type": "Person",
+            "name": "Mathieu-Philippe Bourgeois"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Wspr",
+            "url": "https://getwspr.com"
+        },
+        "mainEntityOfPage": "https://getwspr.com/blog/speaker-labels-private-transcription.html"
+    }
+    </script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 12.04c-.03-2.91 2.38-4.31 2.49-4.38-1.36-1.99-3.48-2.26-4.23-2.29-1.8-.18-3.51 1.06-4.43 1.06-.92 0-2.32-1.04-3.82-1.01-1.96.03-3.78 1.14-4.79 2.9-2.04 3.54-.52 8.78 1.47 11.66.97 1.41 2.13 2.99 3.65 2.93 1.46-.06 2.02-.95 3.79-.95 1.77 0 2.27.95 3.82.92 1.58-.03 2.58-1.43 3.55-2.85 1.12-1.63 1.58-3.21 1.6-3.29-.04-.02-3.07-1.18-3.1-4.7zM14.27 3.5c.81-.98 1.35-2.34 1.2-3.7-1.16.05-2.57.78-3.41 1.75-.75.86-1.41 2.25-1.23 3.58 1.3.1 2.62-.66 3.44-1.63z"/></symbol>
+  <symbol id="i-win" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.45L9.8 2.1v9.45H0V3.45zm0 17.1l9.8 1.35v-9.3H0v7.95zm10.875 1.5L24 24V12.6H10.875v9.45zM10.875 2.1V11.55H24V0L10.875 2.1z"/></symbol>
+  <symbol id="i-linux" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="14.5" rx="6" ry="7.5"/><circle cx="12" cy="6" r="4"/><circle cx="10.4" cy="6" r="1.1" fill="#000"/><circle cx="13.6" cy="6" r="1.1" fill="#000"/><path d="M11 8.4 L12 9.6 L13 8.4 Z" fill="#ff9f0a"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-term" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-cloudoff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 2 20 20M5.8 8.6A5 5 0 0 0 7 18h10M21 15.5A4 4 0 0 0 17.5 10h-1.3A7 7 0 0 0 9.4 5.3"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M10 12v5M13 11v7M16 13v3M7 14v1"/></symbol>
+  <symbol id="i-lang" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c1 4 4 7 7 8M11 5c-1 4-4 7-7 8M13 21l4-9 4 9M14.5 18h5"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 48 48"><rect x="6" y="18" width="5" height="12" rx="2.5" fill="#3d9bff"/><rect x="14" y="10" width="5" height="28" rx="2.5" fill="#3d9bff"/><rect x="22" y="6" width="5" height="36" rx="2.5" fill="#3d9bff"/><rect x="30" y="12" width="5" height="24" rx="2.5" fill="#3d9bff"/><rect x="38" y="20" width="5" height="8" rx="2.5" fill="#3d9bff"/></symbol>
+  <symbol id="i-vol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4zM22 9l-6 6M16 9l6 6"/></symbol>
+</svg>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Wspr home"><svg aria-hidden="true"><use href="#i-logo"/></svg>Wspr</a>
+    <div class="nav-links">
+      <a href="/#how">How it works</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/#films">Films</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <a href="/changelog.html">Changelog</a>
+    </div>
+    <a class="btn btn-primary btn-sm" href="/#download">Download</a>
+    <details class="nav-menu">
+      <summary aria-label="Menu"><svg class="i-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i-shut" aria-hidden="true"><use href="#i-close"/></svg></summary>
+      <div class="nav-sheet">
+        <a href="/#how">How it works</a>
+        <a href="/#privacy">Privacy</a>
+        <a href="/#films">Films</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/changelog.html">Changelog</a>
+        <a href="/support.html">Support</a>
+      </div>
+    </details>
+  </div>
+</nav>
+
+<header class="art-top">
+  <div class="wrap">
+    <div class="art-head cat-privacy">
+      <div class="crumb"><a href="/blog/">Blog</a><span>/</span><span>Privacy</span></div>
+      <span class="tag-cat">Privacy</span>
+      <h1>Who Said What, Privately: Speaker Labels Without the Cloud</h1>
+      <p class="lede">Speaker labels are the reason many people upload their recordings to a cloud service, and they are also where a voice turns into biometric data. Here is how the common tools tell speakers apart, what the law says about voiceprints, and how to get &ldquo;Speaker 1, Speaker 2&rdquo; with nothing uploaded.</p>
+      <div class="byline">
+        <span class="avatar" aria-hidden="true">MB</span>
+        <div><b>Mathieu-Philippe Bourgeois</b><span class="meta">DEC 5, 2026 · 8 MIN READ</span></div>
+      </div>
+    </div>
+    <div class="art-cover cat-privacy rv"><div class="cover lg" aria-hidden="true"><span class="cv-kick">Privacy · Speakers</span><div class="cv-motif"><div class="cv-wave"><i></i><i></i><i></i><i></i><i></i></div></div><svg class="cv-logo"><use href="#i-logo"/></svg></div></div>
+  </div>
+</header>
+
+<div class="art-body">
+  <details class="toc-m">
+    <summary>On this page</summary>
+    <ol data-toc><li><a href="#two-different-things-get-called-speaker-labels">Two different things get called &ldquo;speaker labels&rdquo;</a></li><li><a href="#why-the-law-treats-a-voiceprint-differently">Why the law treats a voiceprint differently</a></li><li><a href="#where-the-voices-go-tool-by-tool">Where the voices go, tool by tool</a></li><li><a href="#how-wspr-labels-speakers">How Wspr labels speakers</a></li><li><a href="#what-it-does-not-do">What it does not do</a></li><li><a href="#the-bottom-line">The bottom line</a></li></ol>
+  </details>
+  <nav class="toc" aria-label="On this page">
+    <h4>On this page</h4>
+    <ul data-toc><li><a href="#two-different-things-get-called-speaker-labels">Two different things get called &ldquo;speaker labels&rdquo;</a></li><li><a href="#why-the-law-treats-a-voiceprint-differently">Why the law treats a voiceprint differently</a></li><li><a href="#where-the-voices-go-tool-by-tool">Where the voices go, tool by tool</a></li><li><a href="#how-wspr-labels-speakers">How Wspr labels speakers</a></li><li><a href="#what-it-does-not-do">What it does not do</a></li><li><a href="#the-bottom-line">The bottom line</a></li></ul>
+  </nav>
+
+  <article class="art-main prose">
+<p>A transcript of a two-person interview without speaker names is a wall of text. Add &ldquo;Speaker 1&rdquo; and &ldquo;Speaker 2&rdquo; and it becomes something you can quote, search and send to a colleague. That one feature, usually called speaker diarization, is why a lot of people upload their recordings to a cloud service in the first place.</p>
+
+<p>It is also the point where transcription stops being about words and starts being about voices. Telling people apart means analysing what makes each voice distinct, and several privacy laws have a name for that kind of data. So before you pick a tool, it is worth knowing where that analysis runs and what is kept afterwards.</p>
+
+<p>Wspr 5.13 added speaker labels to file transcription, and they run on your computer. This article explains how the common tools handle the same job, with each claim taken from the vendor&rsquo;s own pages or a court record as they read on December 5, 2026. I make Wspr, so check the sources at the end and judge for yourself.</p>
+
+<h2 id="two-different-things-get-called-speaker-labels">Two different things get called &ldquo;speaker labels&rdquo;</h2>
+
+<p><strong>Separating voices.</strong> The software listens to one recording and works out that there are, say, three voices, and which one is speaking when. The output is anonymous: Speaker 1, Speaker 2, Speaker 3. Nothing has to be remembered once the transcript is written. This is diarization in the strict sense.</p>
+
+<p><strong>Recognising people.</strong> The software keeps a mathematical description of a voice, a voiceprint, attached to a name, and uses it to recognise the same person in the next recording. This is what lets a meeting assistant write &ldquo;Dana&rdquo; instead of &ldquo;Speaker 2&rdquo; without being told. It is convenient, and it requires storing something that identifies a human being by their body.</p>
+
+<p>The first can be done and forgotten. The second is a database of voices. Most of the legal trouble described below is about the second, and about services where the people in the recording never agreed to either.</p>
+
+<h2 id="why-the-law-treats-a-voiceprint-differently">Why the law treats a voiceprint differently</h2>
+
+<p>A password can be changed. A voice cannot. That is the reasoning behind a group of laws that put voiceprints in the same category as fingerprints:</p>
+
+<ul>
+<li><strong>Illinois.</strong> The Biometric Information Privacy Act says: &ldquo;&lsquo;Biometric identifier&rsquo; means a retina or iris scan, fingerprint, voiceprint, or scan of hand or face geometry.&rdquo; Collecting one requires informed written consent, and the Act sets damages of $1,000 for each negligent violation and $5,000 for each reckless or intentional one.</li>
+<li><strong>Texas and Washington</strong> both name the voiceprint in their own definitions of a biometric identifier.</li>
+<li><strong>The European Union.</strong> The GDPR defines biometric data as data from technical processing of a person&rsquo;s characteristics that &ldquo;allow or confirm the unique identification of that natural person&rdquo;, and Article 9 puts it in the special categories when it is processed to uniquely identify someone. The European Data Protection Board is direct about voice: &ldquo;The use of voice data for user identification implies the processing of biometric data as defined in Article 4.14 of the GDPR.&rdquo;</li>
+<li><strong>Canada.</strong> The federal Privacy Commissioner&rsquo;s biometrics guidance, published in 2025, uses voiceprints as its example of consent done badly: &ldquo;a generic statement like &lsquo;this call may be recorded for identification purposes&rsquo; would generally not be sufficient to obtain valid consent&rdquo;. In Quebec, a database of biometric characteristics has to be disclosed to the Commission d&rsquo;acc&egrave;s &agrave; l&rsquo;information &ldquo;not later than 60 days before it is brought into service.&rdquo;</li>
+</ul>
+
+<p>Even Google, describing the speaker labels in its Pixel Recorder app, notes that the voice models involved &ldquo;may be considered biometric data in some countries or regions.&rdquo;</p>
+
+<p>This has reached the courts. In <em>In re Otter.AI Privacy Litigation</em> in the Northern District of California, the plaintiffs allege, in the court&rsquo;s summary, that &ldquo;Otter captured their voiceprints and created transcripts of the meetings&rdquo; and that it keeps the conversations and voiceprints &ldquo;for its own commercial use, including to train its automatic speech recognition and machine-learning models.&rdquo; Those are allegations, not findings. On August 13, 2026 the judge dismissed some of the claims and let the federal wiretap, California privacy and Illinois biometric claims continue. Two proposed class actions under the Illinois Act were also filed against Fireflies.AI, <em>Cruz</em> in December 2025 and <em>Fricker</em> in 2026; those too are allegations.</p>
+
+<p>The law firm Mayer Brown summed up the exposure for companies in June 2026: voice recordings &ldquo;may implicate biometric or sensitive data rules where the tool creates or uses voiceprints, speaker-identification templates, or other characteristics capable of identifying an individual.&rdquo;</p>
+
+<aside class="callout"><span class="co-lab"><svg aria-hidden="true"><use href="#i-lock"/></svg>Consent still applies</span>
+<p>Running the software on your own computer does not change who has to agree to being recorded. Several US states, California, Illinois and Washington among them, require every party&rsquo;s consent. Local processing answers a different question: once you have a recording you are entitled to have, who else gets a copy of the voices in it.</p></aside>
+
+<h2 id="where-the-voices-go-tool-by-tool">Where the voices go, tool by tool</h2>
+
+<p>Every cell below comes from the vendor&rsquo;s own documentation, quoted where the wording matters.</p>
+
+<div class="tbl-wrap">
+<table class="cmp">
+<thead>
+<tr>
+<th>Tool</th>
+<th>Speaker labels</th>
+<th>Where the voices are analysed</th>
+<th>What it says about voice data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="us"><strong>Wspr</strong></td>
+<td class="us">Yes, in file transcriptions. Speaker 1, Speaker 2, numbered per file</td>
+<td class="us"><strong>On your computer</strong> (Mac, Windows, Linux)</td>
+<td class="us">No voiceprints are made, and no voice is recognised from one file to the next</td>
+</tr>
+<tr>
+<td>Otter</td>
+<td>Yes, and it learns named voices: tagging a speaker will &ldquo;train Otter to automatically identify speakers in future conversations&rdquo;</td>
+<td>Otter&rsquo;s cloud</td>
+<td>Its policy lists training &ldquo;on de-identified audio recordings and on transcriptions (which may contain Personal Information)&rdquo;</td>
+</tr>
+<tr>
+<td>Fireflies</td>
+<td>Yes: &ldquo;Speaker 1&rdquo;, &ldquo;Speaker 2&rdquo; from &ldquo;a vendor for transcription &amp; speaker diarization&rdquo;</td>
+<td>Fireflies&rsquo; cloud and that vendor</td>
+<td>Its trust page says it &ldquo;does not create, store, or process voiceprints&rdquo;; its privacy policy says service providers &ldquo;may extract or generate Voice Data&rdquo; that &ldquo;may be considered &lsquo;biometric identifiers&rsquo;&rdquo; under Illinois law</td>
+</tr>
+<tr>
+<td>Fathom</td>
+<td>Yes: it &ldquo;attributes every line to the right speaker&rdquo;</td>
+<td>Fathom&rsquo;s cloud; data stored in the United States</td>
+<td>Voiceprinting is opt-in and iOS-only, and &ldquo;Fathom does not create a voiceprint of anyone else on the call.&rdquo;</td>
+</tr>
+<tr>
+<td>Microsoft Teams Rooms</td>
+<td>Yes, by enrolled voice profile; otherwise numbered speakers</td>
+<td>Microsoft&rsquo;s cloud, in the organisation&rsquo;s tenant</td>
+<td>Profiles are not used to train models, and a profile &ldquo;will be deleted after one year of no use&rdquo;</td>
+</tr>
+<tr>
+<td>Google Recorder (Pixel)</td>
+<td>Yes, in US English only</td>
+<td>On the phone</td>
+<td>Voice models are &ldquo;deleted within a few minutes after labeling is complete&rdquo;</td>
+</tr>
+<tr>
+<td>MacWhisper</td>
+<td>Yes</td>
+<td>On the Mac with its WhisperKit models, or in the cloud with ElevenLabs or Deepgram if you pick those</td>
+<td>&ldquo;We use local models to transcribe your files&rdquo;</td>
+</tr>
+<tr>
+<td>Superwhisper</td>
+<td>Yes, on the paid plan</td>
+<td>On the Mac: &ldquo;Speaker separation, Apple Calendar data, and saved meetings always stay on your Mac.&rdquo;</td>
+<td>With a local model, &ldquo;your audio and transcripts never leave your device&rdquo;</td>
+</tr>
+<tr>
+<td>Whisper Notes</td>
+<td>Yes</td>
+<td>On the device (iPhone, Mac)</td>
+<td>Recordings &ldquo;never leave your device&rdquo;</td>
+</tr>
+<tr>
+<td>Wispr Flow</td>
+<td>No file transcription: &ldquo;You can&rsquo;t upload, attach or import an existing audio or video file&rdquo;</td>
+<td>&ldquo;Transcription always happens in the cloud&rdquo;</td>
+<td>&ldquo;Your audio is deleted as soon as it&rsquo;s transcribed, unless you&rsquo;ve turned on Dictation cloud storage.&rdquo;</td>
+</tr>
+<tr>
+<td>Buzz, Vibe, noScribe</td>
+<td>Yes</td>
+<td>On your computer (Mac, Windows, Linux)</td>
+<td>Free and open source</td>
+</tr>
+<tr>
+<td>WhisperX</td>
+<td>Yes</td>
+<td>On your computer, from the command line</td>
+<td>Open source; the speaker model needs a Hugging Face account, an access token and acceptance of its publisher&rsquo;s conditions</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>Three things stand out.</p>
+
+<p><strong>The cloud services differ a great deal from each other.</strong> Fathom says in plain words that it does not voiceprint the other people on a call. Otter says in plain words that tagging a speaker trains it to recognise that voice later. Fireflies&rsquo; two documents point in different directions. If you use one of these, the page to read is the privacy policy, not the feature page.</p>
+
+<p><strong>&ldquo;Not used for training&rdquo; and &ldquo;never uploaded&rdquo; are different promises.</strong> A service can keep every commitment it makes about training and retention and still hold a copy of the recording, and of whatever it computed from the voices in it, on servers you do not control. A copy that exists can be breached, subpoenaed, or covered by next year&rsquo;s policy.</p>
+
+<p><strong>Local options exist, and some are free.</strong> Buzz, Vibe and noScribe label speakers on your own machine on all three desktop platforms, and noScribe uses the same speaker model Wspr does. MacWhisper, Superwhisper and Whisper Notes do it on Apple hardware. Wspr is not the only private way to do this. What it offers is speaker labels inside the dictation app you already use, on Mac, Windows and Linux alike, with no account, no token and no subscription.</p>
+
+<h2 id="how-wspr-labels-speakers">How Wspr labels speakers</h2>
+
+<p>In Settings, under General, there is a section called Speakers with one checkbox: <strong>Label speakers in file transcriptions</strong>. It is off by default.</p>
+
+<p>The first time you tick it, Wspr downloads one file: NVIDIA&rsquo;s Nemotron 3 Diarization model, 107&nbsp;MB, from NVIDIA&rsquo;s page on Hugging Face. Wspr checks the file against a known checksum before using it. That download is the only time this feature touches the network, and it needs no Hugging Face account. The model is open-weight; its card describes it as &ldquo;designed to determine &lsquo;who spoke when&rsquo; in real-world audio&rdquo; and says it &ldquo;handles up to eight speakers&rdquo;.</p>
+
+<p>After that, you transcribe a file the way you always have, from the tray menu. Wspr transcribes the words with Whisper, a second small program works out who spoke when, and the two are joined. The result looks like this:</p>
+
+<aside class="callout"><span class="co-lab"><svg aria-hidden="true"><use href="#i-doc"/></svg>Sample output</span>
+<p><strong>Speaker 1:</strong> Thanks for making the time. Can you start with how the pilot went?</p>
+<p><strong>Speaker 2:</strong> Sure. We ran it in two clinics for six weeks.</p>
+<p><strong>Speaker 1:</strong> And the staff?</p>
+<p><strong>Speaker 3:</strong> Mixed at first. By week three nobody wanted to go back.</p></aside>
+
+<p>The labels appear in all three output formats: plain text, timestamps and SRT subtitles. The work runs on your graphics card when it has about 0.6&nbsp;GB of memory free, and on the processor otherwise.</p>
+
+<blockquote class="pull">Wspr separates the voices in one file and then forgets them.</blockquote>
+
+<p>In terms of the two meanings above, Wspr does the first and not the second. It separates the voices in one recording and numbers them in the order they first speak. It does not compute voiceprints, it does not keep a profile of anyone, and Speaker 1 in today&rsquo;s file has no connection to Speaker 1 in tomorrow&rsquo;s. There is nothing to enrol and nothing to delete.</p>
+
+<p>Speaker labels are part of the free tier, within its five file transcriptions. Pro is a one-time $14.99.</p>
+
+<h2 id="what-it-does-not-do">What it does not do</h2>
+
+<ul>
+<li><strong>It does not name people.</strong> You get Speaker 1 and Speaker 2. Putting names on them is a find-and-replace away, and it is the price of keeping no voice profiles.</li>
+<li><strong>It works on files, not live dictation.</strong> Dictation is one person talking to their computer; there is nobody to tell apart.</li>
+<li><strong>Intel Macs are not supported for this feature.</strong> Speaker labels need Linux, Windows, or an Apple silicon Mac on macOS 14.4 or later. Transcription itself is unaffected.</li>
+<li><strong>If you point Wspr at a transcription server of your own</strong>, such as <a href="https://github.com/matpb/hark" target="_blank" rel="noopener">hark</a> on a machine with a bigger graphics card, the recording goes to that server for both steps. It is still your hardware, but it is no longer one computer. The <a href="https://github.com/matpb/hark/blob/main/docs/diarization.md" target="_blank" rel="noopener">hark setup guide</a> covers that case.</li>
+</ul>
+
+<h2 id="the-bottom-line">The bottom line</h2>
+
+<p>Speaker labels are the feature that turns a recording into a usable document, and they are also the feature most likely to turn a voice into a stored identifier. Those two things do not have to come together. Separating voices inside one file needs no account, no upload and no memory of who anyone is.</p>
+
+<p>If your recordings are interviews, client calls, clinical conversations or anything else that involves people who trusted you with their words, the simplest position is the one that needs no policy to defend: the voices were analysed on your machine and nothing was kept. You can <a href="/#download">try it free</a>, and read exactly what Wspr does and does not send in the <a href="/privacy.html">privacy policy</a>. For the wider question of where dictation audio goes, see <a href="/blog/is-voice-typing-private.html">Does Voice Typing Send Your Voice to the Cloud?</a></p>
+
+<p class="src">Sources, all read on December 5, 2026. Law: <a href="https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&amp;ChapterID=57" target="_blank" rel="noopener">Illinois Biometric Information Privacy Act, 740 ILCS 14</a>; <a href="https://app.leg.wa.gov/RCW/default.aspx?cite=19.375.010" target="_blank" rel="noopener">Washington RCW 19.375.010</a>; Texas Business and Commerce Code 503.001; <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679" target="_blank" rel="noopener">GDPR Articles 4(14) and 9</a>; <a href="https://www.edpb.europa.eu/system/files/documents/2021-07/edpb_guidelines_202102_on_vva_v2.0_adopted_en.pdf" target="_blank" rel="noopener">EDPB Guidelines 02/2021 on virtual voice assistants</a>; <a href="https://www.priv.gc.ca/en/privacy-topics/health-information-genetics-biometrics/biometrics/gd_bio_org-final/" target="_blank" rel="noopener">Office of the Privacy Commissioner of Canada, guidance for processing biometrics</a>; <a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-1.1?langCont=en" target="_blank" rel="noopener">Quebec, Act to establish a legal framework for information technology, s. 45</a>. Courts: <a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.454675/gov.uscourts.cand.454675.68.0.pdf" target="_blank" rel="noopener">In re Otter.AI Privacy Litigation, No. 5:25-cv-06911, order of August 13, 2026</a>; Cruz v. Fireflies.AI Corp., No. 3:25-cv-03399 (C.D. Ill.); <a href="https://topclassactions.com/lawsuit-settlements/lawsuit-news/fireflies-ai-sued-over-alleged-unlawful-data-collection-from-meeting-participants/" target="_blank" rel="noopener">Fricker v. Fireflies.AI Corp., No. 1:26-cv-02675 (N.D. Ill.)</a>. Commentary: <a href="https://www.mayerbrown.com/en/insights/publications/2026/06/ai-notetakers-productivity-tool-or-emerging-legal-risk" target="_blank" rel="noopener">Mayer Brown, June 3, 2026</a>. Vendors: Otter <a href="https://help.otter.ai/hc/en-us/articles/360048465453-Tagging-speaker-names-in-a-conversation" target="_blank" rel="noopener">help</a> and <a href="https://otter.ai/privacy-policy" target="_blank" rel="noopener">privacy policy</a>; Fireflies <a href="https://trust.fireflies.ai/faq" target="_blank" rel="noopener">trust FAQ</a> and <a href="https://fireflies.ai/privacy-policy" target="_blank" rel="noopener">privacy policy</a>; Fathom <a href="https://www.fathom.ai/features/ai-transcription" target="_blank" rel="noopener">transcription</a>, <a href="https://help.fathom.video/en/articles/13926529" target="_blank" rel="noopener">iOS</a> and <a href="https://help.fathom.video/en/articles/296512" target="_blank" rel="noopener">data</a> pages; Microsoft <a href="https://learn.microsoft.com/en-us/microsoftteams/rooms/voice-and-face-recognition" target="_blank" rel="noopener">Teams Rooms voice recognition</a>; <a href="https://support.google.com/pixelphone/answer/16269004" target="_blank" rel="noopener">Google Pixel Recorder help</a>; MacWhisper <a href="https://www.macwhisper.com/" target="_blank" rel="noopener">site</a> and <a href="https://docs.macwhisper.com/article/32-automatic-speaker-recognition-in-macwhisper" target="_blank" rel="noopener">speaker recognition help</a>; Superwhisper <a href="https://superwhisper.com/docs/billing/plans.md" target="_blank" rel="noopener">plans</a>, <a href="https://superwhisper.com/docs/meetings/offline.md" target="_blank" rel="noopener">meetings</a> and <a href="https://superwhisper.com/privacy" target="_blank" rel="noopener">privacy</a> pages; <a href="https://whispernotes.app/faq.md" target="_blank" rel="noopener">Whisper Notes FAQ</a>; Wispr Flow <a href="https://docs.wisprflow.ai/articles/7689167034-can-i-upload-audio-files-to-wispr-flow-for-transcription" target="_blank" rel="noopener">help</a> and <a href="https://wisprflow.ai/privacy" target="_blank" rel="noopener">privacy</a> pages; <a href="https://github.com/chidiwilliams/buzz" target="_blank" rel="noopener">Buzz</a>, <a href="https://github.com/thewh1teagle/vibe" target="_blank" rel="noopener">Vibe</a>, <a href="https://github.com/kaixxx/noScribe" target="_blank" rel="noopener">noScribe</a> and <a href="https://github.com/m-bain/whisperX" target="_blank" rel="noopener">WhisperX</a> project pages; the <a href="https://huggingface.co/pyannote/speaker-diarization-community-1" target="_blank" rel="noopener">pyannote model card</a>; and NVIDIA&rsquo;s <a href="https://huggingface.co/nvidia/Nemotron-3-Diarization" target="_blank" rel="noopener">Nemotron 3 Diarization model card</a>. Products change; check the linked pages before relying on any of this.</p>
+  </article>
+
+  <aside class="side">
+    <div class="side-card">
+      <svg class="lx" aria-hidden="true"><use href="#i-lock"/></svg>
+      <h4>Your voice stays on your computer</h4>
+      <p>On-device transcription. No account, no analytics.</p>
+      <a class="btn btn-primary btn-sm" href="/#download">Download</a>
+    </div>
+  </aside>
+</div>
+
+<div class="art-after">
+  <section class="art-cta rv">
+    <div class="wave"><i></i><i></i><i></i><i></i><i></i></div>
+    <h2 class="h-3">Your voice stays on your computer.</h2>
+    <p>Transcription runs on-device. No account, no analytics, and nothing uploaded.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="/#download">Download Wspr free</a>
+      <a class="btn btn-ghost" href="/#privacy">See how it stays private</a>
+    </div>
+  </section>
+  <div class="author rv">
+    <span class="avatar" aria-hidden="true">MB</span>
+    <div><b>Mathieu-Philippe Bourgeois</b><p>Builds Wspr. Writes about on-device AI and the tools around it.</p></div>
+  </div>
+</div>
+
+<section class="more">
+  <div class="wrap">
+    <div class="more-head">
+      <h2 class="h-3" style="font-size:26px;letter-spacing:-.025em">Keep reading</h2>
+      <a class="go" href="/blog/">All posts <svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="grid">
+<a class="card cat-privacy rv" href="/blog/is-voice-typing-private.html" data-cat="Privacy">
+  <div class="cover" aria-hidden="true"><span class="cv-kick">Privacy · Cloud</span><div class="cv-motif"><div class="cv-cloud"><svg viewBox="0 0 36 26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 21.5h-1A5.5 5.5 0 0 1 8 10.6a8 8 0 0 1 15.2-1.9A6.4 6.4 0 0 1 27 21.5H14"/><path d="M4 2.5l28 21" stroke-width="1.6"/></svg></div></div><svg class="cv-logo"><use href="#i-logo"/></svg></div>
+  <div class="card-body">
+    <span class="tag-cat">Privacy</span>
+    <h3>Does Voice Typing Send Your Voice to the Cloud?</h3>
+    <p>What Windows, Google, Apple, and cloud dictation apps actually do with your audio in 2026, and why on-device is the only privacy you can verify.</p>
+    <span class="meta">JUN 17, 2026 · 5 MIN READ</span>
+  </div>
+</a>
+<a class="card cat-privacy rv" href="/blog/private-dictation-mac.html" data-cat="Privacy">
+  <div class="cover" aria-hidden="true"><span class="cv-kick">Privacy · Mac</span><div class="cv-motif"><div class="cv-lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/><circle cx="12" cy="16" r="1.2" fill="currentColor" stroke="none"/></svg></div></div><svg class="cv-logo"><use href="#i-logo"/></svg></div>
+  <div class="card-body">
+    <span class="tag-cat">Privacy</span>
+    <h3>How to Dictate on Mac Without Sending Your Voice to the Cloud</h3>
+    <p>Most dictation apps send your audio to remote servers. Here’s how on-device transcription works with whisper.cpp and local GPU acceleration, and why it matters.</p>
+    <span class="meta">MAR 22, 2026 · 5 MIN READ</span>
+  </div>
+</a>
+<a class="card cat-models rv" href="/blog/best-speech-to-text-models-2026.html" data-cat="Models">
+  <div class="cover" aria-hidden="true"><span class="cv-kick">Models · 2026</span><div class="cv-motif"><div class="cv-chart"><i style="--h:26%"></i><i style="--h:40%"></i><i style="--h:58%"></i><i style="--h:80%"></i><i class=hi style="--h:100%"></i></div></div><svg class="cv-logo"><use href="#i-logo"/></svg></div>
+  <div class="card-body">
+    <span class="tag-cat">Models</span>
+    <h3>The 2026 Speech-to-Text Model Boom: Qwen3-ASR, Voxtral, Cohere Transcribe &amp; Why the Model Isn’t Your Bottleneck</h3>
+    <p>Whisper no longer makes the top 20 of the Open ASR Leaderboard, and less than one WER point separates the leaders. Here are the real numbers, and the honest reason a better model won’t make your dictation feel better.</p>
+    <span class="meta">JUL 30, 2026 · 7 MIN READ</span>
+  </div>
+</a>
+    </div>
+  </div>
+</section>
+
+<script>
+const links = [...document.querySelectorAll('[data-toc] a')];
+const heads = [...document.querySelectorAll('.prose h2')];
+const spy = new IntersectionObserver(es => {
+  es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); });
+}, { rootMargin: '-90px 0px -65% 0px' });
+heads.forEach(h => spy.observe(h));
+</script>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/"><svg aria-hidden="true"><use href="#i-logo"/></svg>Wspr</a>
+        <p class="tagline">On-device voice to text for macOS, Windows and Linux.</p>
+      </div>
+      <div><h4>Product</h4><ul><li><a href="/#how">How it works</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/changelog.html">Changelog</a></li><li><a href="/#download">Download</a></li></ul></div>
+      <div><h4>Compare</h4><ul><li><a href="/vs/wispr-flow/">vs Wispr Flow</a></li><li><a href="/vs/superwhisper/">vs Superwhisper</a></li><li><a href="/linux-voice-to-text/">Voice to text on Linux</a></li></ul></div>
+      <div><h4>Resources</h4><ul><li><a href="/blog/">Blog</a></li><li><a href="/support.html">Support</a></li><li><a href="/privacy.html">Privacy policy</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span>&copy; 2026 <a href="https://matpb.com" target="_blank" rel="noopener">Mathieu-Philippe Bourgeois</a> &middot; matpb.com &middot; Closed source, built independently, not affiliated with Wispr Flow.</span><span>Made for people who think out loud.</span></div>
+  </div>
+</footer>
+<script src="/site.js?v=20260930" defer></script>
+</body>
+</html>

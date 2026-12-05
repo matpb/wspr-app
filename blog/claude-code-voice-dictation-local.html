@@ -46,6 +46,7 @@
         "headline": "Claude Code Voice Mode Not Available? How to Dictate Locally Instead",
         "description": "Claude Code's built-in voice dictation sends audio to Anthropic's servers and needs a claude.ai sign-in, so it is unavailable with an API key, Bedrock, or over SSH. What the docs say, and how to dictate to Claude Code on-device on macOS, Windows and Linux.",
         "datePublished": "2026-11-18",
+        "dateModified": "2026-12-05",
         "author": {
             "@type": "Person",
             "name": "Mathieu-Philippe Bourgeois"
@@ -156,7 +157,7 @@
 <p>A few details worth knowing before you compare it with anything else:</p>
 
 <ul>
-<li>Recording &ldquo;stops automatically after 15 seconds of silence or two minutes total.&rdquo;</li>
+<li>Recording &ldquo;stops by itself after 60 seconds with no recognized words or after 10 minutes total.&rdquo;</li>
 <li>It covers 20 dictation languages, and falls back to English when your configured language is not on the list.</li>
 <li>It is tuned for developers: &ldquo;your current project name and git branch name are added as recognition hints automatically.&rdquo;</li>
 <li>Transcription &ldquo;does not consume Claude messages or tokens.&rdquo;</li>

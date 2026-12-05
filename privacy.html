@@ -86,24 +86,26 @@
   <span class="eyebrow green">Legal</span>
   <h1 class="h-1">Privacy <em class="acc green">Policy</em></h1>
   <p class="lede">Wspr is designed with privacy as a core principle. This policy explains how the app handles your data.</p>
-  <p class="updated">Last updated: March 27, 2026</p>
+  <p class="updated">Last updated: December 5, 2026</p>
 </div></header>
 <main class="doc-main"><div class="wrap doc">
 <div class="summary"><span class="co-lab"><svg aria-hidden="true"><use href="#i-check"/></svg>In short</span>
 <ul>
 <li><svg aria-hidden="true"><use href="#i-check"/></svg>Wspr does not collect, store, or transmit any personal data to us. We have no servers, no analytics, no crash reporting, and no user accounts.</li>
-<li><svg aria-hidden="true"><use href="#i-check"/></svg>Your audio recordings are processed locally and are never sent to any external server.</li>
+<li><svg aria-hidden="true"><use href="#i-check"/></svg>Your audio recordings are processed on your computer. They are never sent to us or to any cloud service.</li>
 <li><svg aria-hidden="true"><use href="#i-check"/></svg>Optional AI text rewriting sends your transcribed text, never audio, directly from your device to the provider you chose, using your own API key.</li>
 </ul></div>
 <div class="prose" style="margin-top:1.6em">
 
     <h2>Data Collection</h2>
     <p>Wspr does not collect, store, or transmit any personal data to us. We have no servers, no analytics, no crash reporting, and no user accounts.</p>
-    <p>Is Wspr open source? No, Wspr is closed source: one developer builds and sells it, which is how it stays a one-time purchase. Your audio still never leaves your computer, and you can check that yourself: transcription works with the Wi‑Fi off. Wspr only goes online to download the speech model you pick, check for updates, activate a Pro licence, and send text to your Rewrite provider if you turn Rewrite on. The GitHub page holds this website and the downloads, not the app's code.</p>
+    <p>Is Wspr open source? No, Wspr is closed source: one developer builds and sells it, which is how it stays a one-time purchase. Your audio still never leaves your computer, and you can check that yourself: transcription works with the Wi‑Fi off. Wspr only goes online to download the speech model you pick, download the speaker model if you turn on speaker labels, check for updates, activate a Pro licence, and send text to your Rewrite provider if you turn Rewrite on. The GitHub page holds this website and the downloads, not the app's code.</p>
     <p>This website, getwspr.com, counts visits with Cloudflare Web Analytics. That is the website, not the app: the app sends none of it.</p>
 
     <h2>Audio Processing</h2>
-    <p>All speech-to-text transcription is performed entirely on your device using whisper.cpp with GPU acceleration. Your audio recordings are processed locally and are never sent to any external server. Temporary audio files are deleted immediately after transcription.</p>
+    <p>All speech-to-text transcription is performed entirely on your device using whisper.cpp with GPU acceleration. Your audio recordings are processed locally and are never sent to us or to any cloud service. Temporary audio files are deleted immediately after transcription.</p>
+    <p>Speaker labels for file transcription are optional and off by default. Turning them on downloads one model file (107 MB) from Hugging Face; after that, the voices in a recording are separated on your device. Wspr does not create voiceprints and keeps no profile of any speaker.</p>
+    <p>If you choose to connect Wspr to a transcription server of your own, your audio is sent to the address you entered and nowhere else.</p>
 
     <h2>AI Text Rewriting</h2>
     <p>Wspr offers optional AI text rewriting through:</p>
